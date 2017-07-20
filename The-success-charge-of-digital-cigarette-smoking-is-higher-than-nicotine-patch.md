@@ -1,0 +1,16 @@
+Research on the European Society of Respiratory Society held in Barcelona, ​​Spain: Electronic cigarettes and nicotine patches are equally effective in assisting smokers[stop smoking](https://www.ave40.com). However, electronic cigarettes may be more powerful in helping those who do not[ quit smoking](https://www.ave40.com).
+
+The new take a look at covered 657 people who smoke the usage of e-cigarettes, counterfeit electronic cigarettes (excluding any nicotine) or nicotine patch for thirteen weeks. At the cease of the six-month study, about 6% of the individuals had effectively end smoking.
+
+The rate of [smoking cessation ](https://www.ave40.com)turned into 7.3% for the digital cigarettes group, 5.Eight% for the nicotine patch institution and four.1% for the counterfeit electronic cigarette group. According to Chris Buren, director of the National Institute of Health Innovation at the University of Auckland in New Zealand, those variations were no longer statistically good sized. The results display that electronic cigarettes can assist humans reduce their smoking cessation time by way of six months than nicotine patch.
+![](https://www.ave40.com/media/catalog/product/cache/1/thumbnail/450x/9df78eab33525d08d6e5fb8d27136e95/w/i/wismec_reuleaux_rx_gen3_with_gnome_full_kit-1.jpg)
+
+
+
+6 months after the a success smoking cessation of electronic cigarettes organization, fifty seven% of people reduced their daily consumption of at least half, even as the nicotine patch institution turned into forty one%. Researchers say folks that use electronic cigarettes - which include using faux variations, approximately ninety% of human beings endorse their households and buddies also use, as compared to most effective sixty three% nicotine patch group. They also concluded that electronic cigarettes were greater at ease in safety than nicotine patches.
+
+Chris Buren said: "Although our results do now not display any clear variations between electronic cigarettes and nuns, but in six months after the successful smoking cessation, it seems certain that digital cigarettes can assist more efficiently It is thrilling to be aware that during our take a look at it changed into observed that the usage of digital cigarettes became more passionate than the use of nicotine patches, and that the share of digital cigarettes to their households or friends turned into a ways more than that of nicotine stickers This can be proved with the aid of the character.
+
+"There are loads of unknown factors approximately the effectiveness and lengthy-term impact of digital cigarettes, and in view of the growing recognition of those devices in many countries, as well as the accompanying regulatory uncertainties and inconsistencies, larger and greater Long - term trials are urgently had to decide whether or not electronic cigarette equipment is likely to play its own capability, powerful and popularized to help end smoking.
+
+Peter Hayek, professor of preventive remedy on the University of Queen Mary, University of Queensland, University of Maryland, and director of the Tobacco Dependence Research Department, explains that a "groundbreaking have a look at" indicates that electronic cigarettes are probable to boom smokers' Quantity, lowering the price of smokers and health care structures.
